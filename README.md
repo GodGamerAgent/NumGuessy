@@ -18,7 +18,7 @@ No build tools or dependencies are required.
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/<your-username>/NumGuessy.git
+   git clone https://github.com/GodGamerAgent/NumGuessy.git
    cd NumGuessy
    ```
 2. Open `index.html` directly in any web browser.
